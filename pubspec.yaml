@@ -1,0 +1,25 @@
+name: task_manager_app
+description: A Flutter task management app using StatefulWidget and setState, featuring CRUD operations, priority sorting, persistence, and gold/blue theming.
+
+publish_to: 'none' # Prevent accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+
+  # Optional: For adaptive icons and platform visuals
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
